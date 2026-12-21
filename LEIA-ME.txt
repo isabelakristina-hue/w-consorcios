@@ -1,0 +1,25 @@
+W CONSÓRCIOS — SISTEMA DE GESTÃO
+
+Mantenha todos os arquivos desta pasta juntos, num lugar fixo (ex.: Documentos\W Consorcios).
+
+SE A EMPRESA JÁ USA UMA VERSÃO ANTERIOR
+1. Na versão antiga: Configurações > Geral e backup > Fazer backup agora. Guarde o arquivo.
+2. Substitua o arquivo antigo pelo novo e abra no mesmo navegador.
+3. Se os dados não aparecerem: Configurações > Restaurar backup e escolha o arquivo guardado.
+
+PRIMEIRO USO
+1. Abra "W Consorcios - Gestao.html" no Chrome ou Edge.
+2. O sistema abre sem senha. Para exigir: Sistema > Usuários e acessos > Religar login e senha.
+3. No convite "Pasta de backup do sistema", clique em Criar pasta de backup e escolha o local.
+4. Cadastre os bancos, confira vendedores e metas e comece a lançar as vendas.
+
+BACKUP
+- Automático todo dia às 12:00 (com o sistema fechado, é feito na próxima abertura após esse horário).
+- A qualquer momento: botão Backup no topo da tela.
+- Protegido por senha: Sistema > Central de segurança > Ativar.
+  GUARDE ESSA SENHA: sem ela não é possível restaurar.
+
+CORES: Configurações > Geral e backup > Aparência do sistema.
+
+ÍCONES NA ÁREA DE TRABALHO (Windows): Configurações > Geral e backup > Atalhos na área de trabalho.
+Os arquivos terminados em _Wagner.ico são as versões em preto e laranja.

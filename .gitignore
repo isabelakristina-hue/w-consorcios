@@ -1,0 +1,5 @@
+*Backup*.json
+*backup*.json
+*.csv
+.DS_Store
+Thumbs.db
