@@ -7,3 +7,4 @@
 - Não mudar `KEY`, `NS` ("_empresa") nem o endereço do site: os dados ficam no navegador de cada aparelho, presos a eles.
 - Os dados ainda não são compartilhados entre aparelhos; isso exige banco de dados e login no servidor.
 - Nunca colocar backups ou dados de clientes no repositório.
+- Prévia (artefato privado da Isabela): https://claude.ai/artifact/UN9Z9SEejF3yyNyRTpRTUD (slug dd9aa27d-2808-4113-80c9-d68e18c8dec2). Atualizar sempre esse mesmo.
