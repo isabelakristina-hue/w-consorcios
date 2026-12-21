@@ -1,0 +1,8 @@
+# sempre entregar a versão mais nova e não aparecer no Google
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-cache, must-revalidate"
+  Header set X-Robots-Tag "noindex, nofollow"
+  Header set X-Frame-Options "DENY"
+  Header set X-Content-Type-Options "nosniff"
+</IfModule>
+Options -Indexes
